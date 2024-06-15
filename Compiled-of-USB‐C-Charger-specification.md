@@ -1,7 +1,7 @@
 | Brand | Name | Link | Description | CC full-support | Note |
 |-------|------|------|-------------|-----------------|------|
 | Anker |  737 GaNPrime 120W | [Amazon](https://www.amazon.com/Anker-Charger-GaNPrime-Compact-Foldable/dp/B09W2N774C)| PPS 3.3 - 11.0 @ 3A |    |      |
-| Anker | 737 Powerbank      |  [Amazon](https://www.amazon.com/Anker-PowerCore-Portable-Charger-Compatible/dp/B09VPHVT2Z)    | PPS 3.3 - 21.0 @ 5A            |                 |      |
+| Anker | 737 Powerbank 140W     |  [Amazon](https://www.amazon.com/Anker-PowerCore-Portable-Charger-Compatible/dp/B09VPHVT2Z)    | PPS 3.3 - 21.0 @ 5A            |                 |      |
 | Anker | 521 PowerHouse      |  [Amazon](https://www.amazon.com/Anker-Portable-Generator-Station-Outdoor/dp/B09FF46FQ9)    | PPS 3.3 - 11.0 @ 3A            |                 |      |
 | UGREEN |  Nexode Pro 100W    | [Amazon](https://www.amazon.com/UGREEN-Charger-Compact-MacBook-Pixelbook/dp/B0CCVQB7MY/)|  PPS 3.3 - 21.0 @ 5A  |         ☑         |      |
 | UGREEN |  Nexode 100W    |  [Amazon](https://www.amazon.com/UGREEN-100W-USB-Multiport-Charger/dp/B091Z6JNX4)    | PPS 3.3 - 21.0 @ 3A |   ☑  |  |
