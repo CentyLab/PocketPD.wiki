@@ -9,7 +9,7 @@
 | UGREEN |  Nexode 140W    |  [Amazon](https://www.amazon.com/UGREEN-Charger-Nexode-Compatible-MacBook/dp/B0B129DM9T)    | PPS 3.3 - 21.0 @ 5A   <br> EPR 28V @ 5A|    ☑        |      |
 | AOHI |  Magcube 140W    |  [Amazon](https://www.amazon.com/AOHI-Magcube-Charger-MacBook-Foldable/dp/B0C4GWH7KL)    | PPS 3.3 - 21.0 @ 5A <br> EPR 28V @ 5A |    Not tested        |      |
 
-## Constant current full support
+## Constant Current full support
 (CC full-support)
 
 This mean that if you set a max target voltage with-in range and any current limit with-in range, the charger will operate in constant voltage mode, or reduce voltage to meet the desire current limit. Adjusting this current will immediately change the applied voltage. User are free to switch between constant voltage and constant current as many time during operation.
