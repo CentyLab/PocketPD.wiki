@@ -24,4 +24,22 @@ Then...
 
 Done!
 
+# Flash firmware with BOOT button
+
+**Step 1:** Locate your BOOT button on our PocketPD.
++ In PocketPD HW1.0, there is an opening at the back. Short this pin with a tweezer.
++ In PocketPD HW1.1+, there is a BOOT button on the side. Press this button with a pen tip.
+
+<img src="https://github.com/user-attachments/assets/1804fdf9-509f-4742-815c-b431cfe4bd21" width="70%">
+
+<img src="https://github.com/user-attachments/assets/73e8c223-d338-49a6-9ce4-199889717262" width="70%">
+
+**Step 2:** Plug in PocketPD via USB cable. This can be C to C or A to C cable. New drive should pop up.
+
+**Step 3:** Download the appropriate .uf2 file from [PocketPD Release](https://github.com/CentyLab/PocketPD/releases). And drop into the RPI-RP2 drive. Check [Firmware compability](https://github.com/CentyLab/PocketPD?tab=readme-ov-file#firmware-compability) if you are unsure which firmware type to choose for your hardware.
+
+<img width="776" height="186" alt="image" src="https://github.com/user-attachments/assets/bbdd1553-fa68-4f54-90cd-49e4eae22d9b" />
+
+Done!
+
 
