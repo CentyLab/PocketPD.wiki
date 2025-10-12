@@ -18,7 +18,7 @@ Then...
 
 <img width="685" height="399" alt="image" src="https://github.com/user-attachments/assets/441ca4ee-be08-4fb4-b46b-d800e496757f" />
 
-**Step 5:** Download the appropriate .uf2 file from [PocketPD Release](https://github.com/CentyLab/PocketPD/releases). And drop into the RPI-RP2 drive. Check [Firmware compability](https://github.com/CentyLab/PocketPD?tab=readme-ov-file#firmware-compability) if you are unsure which firmware type to choose for your hardware.
+**Step 5:** Download the appropriate .uf2 file from [PocketPD Release](https://github.com/CentyLab/PocketPD/releases). And paste into the root of RPI-RP2 drive. Check [Firmware compability](https://github.com/CentyLab/PocketPD?tab=readme-ov-file#firmware-compability) if you are unsure which firmware type to choose for your hardware.
 
 <img width="776" height="186" alt="image" src="https://github.com/user-attachments/assets/bbdd1553-fa68-4f54-90cd-49e4eae22d9b" />
 
@@ -36,7 +36,7 @@ Done!
 
 **Step 2:** Plug in PocketPD via USB cable. This can be C to C or A to C cable. New drive should pop up.
 
-**Step 3:** Download the appropriate .uf2 file from [PocketPD Release](https://github.com/CentyLab/PocketPD/releases). And drop into the RPI-RP2 drive. Check [Firmware compability](https://github.com/CentyLab/PocketPD?tab=readme-ov-file#firmware-compability) if you are unsure which firmware type to choose for your hardware.
+**Step 3:** Download the appropriate .uf2 file from [PocketPD Release](https://github.com/CentyLab/PocketPD/releases). And paste into the root of RPI-RP2 drive. Check [Firmware compability](https://github.com/CentyLab/PocketPD?tab=readme-ov-file#firmware-compability) if you are unsure which firmware type to choose for your hardware.
 
 <img width="776" height="186" alt="image" src="https://github.com/user-attachments/assets/bbdd1553-fa68-4f54-90cd-49e4eae22d9b" />
 
