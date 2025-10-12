@@ -1,1 +1,27 @@
-place holder
+# Flash firmware with PuTTY / Window
+
+Step 1: Download [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+
+Step 2: Right click on Window -> Device Manager. Scroll to Ports (COM & LPT)
+
+<img width="312" height="155" alt="image" src="https://github.com/user-attachments/assets/f837680b-ef8d-4c5b-8535-432e71db2982" />
+
+Step 3: Plug in PocketPD via USB cable. This can be C to C or A to C cable. New port should pop up. Example here shows **COM23**
+
+<img width="318" height="129" alt="image" src="https://github.com/user-attachments/assets/68640112-13b6-45a3-8a87-3fef908d3488" />
+
+Step 4: Open Putty -> Select Serial -> Put in your port number -> Speed is 1200. -> Select Open. Now PocketPD will appear as a drive on your Window Explorer.
+
+<img width="454" height="442" alt="image" src="https://github.com/user-attachments/assets/7cef1a5e-3757-4170-8b8c-f762bdf2e20a" />
+
+Then...
+
+<img width="685" height="399" alt="image" src="https://github.com/user-attachments/assets/441ca4ee-be08-4fb4-b46b-d800e496757f" />
+
+Step 5: Download the appropriate .uf2 file from [PocketPD Release](https://github.com/CentyLab/PocketPD/releases). And drop into the RPI-RP2 drive. Check [Firmware compability](https://github.com/CentyLab/PocketPD?tab=readme-ov-file#firmware-compability) if you are unsure which firmware type to choose for your hardware.
+
+<img width="776" height="186" alt="image" src="https://github.com/user-attachments/assets/bbdd1553-fa68-4f54-90cd-49e4eae22d9b" />
+
+Done!
+
+
