@@ -1,4 +1,4 @@
-# Flash firmware with PuTTY / Window
+# Flash firmware with PuTTY (Window)
 
 **Step 1:** Download [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
@@ -24,7 +24,9 @@ Then...
 
 Done!
 
-# Flash firmware with BOOT button
+# Flash firmware with BOOT button (Window/MacOS/Linux)
+
+### If PocketPD doesn't show up as drive, connect it through any USB Hub. Both USB2 or USB3 hub will work. [Issue #23](https://github.com/CentyLab/PocketPD/issues/23)
 
 **Step 1:** Locate your BOOT button on our PocketPD.
 + In PocketPD HW1.0, there is an opening at the back. Short this pin with a tweezer.
